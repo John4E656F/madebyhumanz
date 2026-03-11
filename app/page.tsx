@@ -1,4 +1,5 @@
 import Navigation from '@/components/Navigation'
+import HumanTouch from '@/components/HumanTouch'
 import Hero from '@/components/Hero'
 import Services from '@/components/Services'
 import Portfolio from '@/components/Portfolio'
@@ -10,6 +11,7 @@ export default function Home() {
   return (
     <main className="min-h-screen">
       <Navigation />
+      <HumanTouch />
       <Hero />
       <Services />
       <Portfolio />
